@@ -1,5 +1,4 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>رأي الطلبة – استطلاع رأي</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -71,5 +70,5 @@ try{firebase.initializeApp(CFG);db=firebase.firestore();
 firebase.auth().signInAnonymously().then(c=>{AU=c.user.uid;
 db.collection("votes").onSnapshot(s=>{V={};s.forEach(x=>V[x.id]=x.data().v);mine=V[AU]||null;render()});
 db.collection("comments").orderBy("ts","desc").limit(100).onSnapshot(s=>{C=s.docs.map(x=>({id:x.id,...x.data()}));render()})}).catch(()=>{$("#st").textContent="فعّل الدخول المجهول (Anonymous) في Firebase."})}catch(e){$("#st").textContent="أضف إعدادات Firebase في الملف."}
-render();
-</script></body></html>
+render();html
+
